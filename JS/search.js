@@ -569,7 +569,7 @@ const movies = [
     genres: ["Comedy","Drama"],
     image: "images/NightSchool.jpg",
     link: "Movies/Movie?movie=night-school"
-  }
+  },
   
     
   
